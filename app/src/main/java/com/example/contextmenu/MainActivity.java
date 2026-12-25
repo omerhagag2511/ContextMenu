@@ -79,7 +79,7 @@ public class MainActivity extends AppCompatActivity {
         text2.setText("");
         return true;
     }
-
+// 3rd commit
     private boolean isValid(String s) {
         Pattern pattern = Pattern.compile("-?\\d{1,9}");
         Matcher m = pattern.matcher(s);
